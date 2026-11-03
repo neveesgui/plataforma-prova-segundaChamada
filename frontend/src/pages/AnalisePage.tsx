@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { api } from '../api';
 import { ExigenciaPagamento, Perfil, Solicitacao } from '../types';
 import { formatarCpf, formatarDataHora, ROTULO_PAGAMENTO } from '../format';
+import { Rodape } from '../components/Layout';
 import {
   Aviso,
   Carregando,
@@ -594,6 +595,7 @@ export function AnalisePage({
           )}
         </div>
       </div>
+      <Rodape largo />
     </div>
   );
 }

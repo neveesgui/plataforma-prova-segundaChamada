@@ -1664,21 +1664,96 @@ legend {
 /* -------------------------------------------------------------------------- */
 /* Rodapé                                                                     */
 /* -------------------------------------------------------------------------- */
+.rodape-wrapper,
 .rodape {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 24px;
+  width: 100%;
+  margin-top: auto;
   border-top: 1px solid var(--borda);
-  display: flex;
-  justify-content: space-between;
-  font-size: 12.5px;
-  color: var(--texto-suave);
-  flex-wrap: wrap;
-  gap: 12px;
+  background-color: transparent;
 }
 
-.rodape.largo {
+.rodape-conteudo {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rodape-wrapper.largo .rodape-conteudo,
+.rodape.largo .rodape-conteudo {
   max-width: 1400px;
+}
+
+.rodape-institucional {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12.5px;
+  color: var(--texto-suave);
+}
+
+.rodape-divisor {
+  color: var(--borda);
+}
+
+.rodape-autor-container {
+  border-top: 1px solid var(--borda);
+  padding-top: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.rodape-autor-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 400;
+  transition: all 0.2s ease;
+  padding: 4px 8px;
+  margin-left: -8px;
+  border-radius: 8px;
+}
+
+.rodape-autor-link:hover {
+  background-color: rgba(15, 23, 42, 0.04);
+  color: #0f172a;
+}
+
+.rodape-autor-link:hover .rodape-github-icon {
+  color: #0f172a;
+  transform: scale(1.06);
+}
+
+.rodape-github-icon {
+  width: 20px;
+  height: 20px;
+  color: #334155;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.rodape-autor-texto {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.rodape-autor-texto strong {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.rodape-autor-link:hover .rodape-autor-texto strong {
+  color: #000000;
 }
 
 /* -------------------------------------------------------------------------- */
