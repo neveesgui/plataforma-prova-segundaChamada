@@ -1,0 +1,30 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Banco de dados local e arquivos privados (atestados / provas)
+*.db
+*.sqlite
+*.sqlite3
+backend/storage_privado/
+
+# Node / Build Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Sistema operacional e IDEs
+.DS_Store
+.vscode/
+.idea/
