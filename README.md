@@ -44,8 +44,8 @@ Desenvolvida com foco em **altíssima usabilidade (UI/UX no padrão Apple Human 
 - **Upload Seguro da Avaliação:** Anexo da prova oficial de 2ª chamada (`.pdf`, `.docx`) que é sincronizada instantaneamente para a Secretaria.
 - **Comunicação de Divergência:** Campo de parecer/justificativa caso a Coordenação tenha posicionamento contrário ao da Secretaria.
 
-### 📊 4. Importador de Matriz Curricular (Excel & CSV)
-- Importador híbrido capaz de processar grades completas tanto em formato tradicional **CSV** quanto em planilhas **Microsoft Excel (.xlsx)** sem dependências pesadas, populando cursos e disciplinas em segundos.
+### 📊 4. Importador de Matriz Curricular (PDF, Excel & CSV)
+- Pipeline automatizado (`matriz_parser.py`) capaz de extrair e estruturar matrizes curriculares diretamente de **PDFs institucionais** (via `pdfplumber`, com análise de coordenadas e preview em staging), além de planilhas **Microsoft Excel (`.xlsx`)** e arquivos **CSV**, populando cursos, semestres e disciplinas com agilidade.
 
 ---
 
@@ -86,8 +86,14 @@ flowchart TD
 - **Framework:** [FastAPI](https://fastapi.tiangolo.com/) (Python 3.10+)
 - **Concorrência & ASGI:** Uvicorn
 - **Regras de Negócio de Prazo:** Motor em Python calculando 72 horas úteis (expurgo de sábados, domingos e feriados nacionais)
-- **Parser de Planilhas:** Extrator nativo OpenXML/ZIP para `.xlsx` e leitor de `.csv` com encoding resiliente UTF-8/Latin-1
+- **Parser de Matrizes e Planilhas:** Pipeline em Python com `pdfplumber` para extração estruturada de matrizes curriculares em PDF, além de extrator nativo OpenXML/ZIP para `.xlsx` e leitor de `.csv` com encoding resiliente UTF-8/Latin-1
 - **Armazenamento Seguro:** Segregação de arquivos locais sob controle estrito de papéis e compatibilidade total com Supabase Storage / S3
+
+---
+
+## 📸 Screenshots / Demo
+
+> *Espaço reservado para capturas de tela do Portal do Aluno, Painel da Secretaria, Coordenação e Importador de Matriz.*
 
 ---
 
